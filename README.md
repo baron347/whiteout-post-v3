@@ -1,8 +1,10 @@
 # WHITEOUT POST: last mail plane over the drowning fjords — 9 sorties, 24 stages, 4 storm fronts, 18 refits, 22 feats, 8 stations remember you
 
-[![Competition](https://make.fun/c/best-flight-game-20261220-1200/badge/competition.svg)](https://make.fun/c/best-flight-game-20261220-1200)
-[![Rank](https://make.fun/c/best-flight-game-20261220-1200/badge/rank.svg)](https://make.fun/c/best-flight-game-20261220-1200)
-[![Reward](https://make.fun/c/best-flight-game-20261220-1200/badge/reward.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![Competition](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![Rank](https://make.fun/badge/best-flight-game-20261220-1200/baron347/whiteout-post-v3/rank.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+[![Reward](https://make.fun/badge/best-flight-game-20261220-1200/baron347/whiteout-post-v3/reward.svg)](https://make.fun/c/best-flight-game-20261220-1200)
+
+
 
 **Bounty:** https://make.fun/c/best-flight-game-20261220-1200
 **Referral:** `na41kg1z` — join make.fun with referral code **na41kg1z**.
