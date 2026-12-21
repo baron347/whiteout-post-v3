@@ -1,0 +1,1 @@
+{"description":"WHITEOUT POST: last mail plane over the drowning fjords — 9 sorties, 24 stages, 4 storm fronts, 18 refits, 22 feats, 8 stations remember you","license":"MIT","name":"whiteout-post","private":true,"scripts":{"playtest":"node tests/playtest.mjs","start":"node main.ts"},"type":"module","version":"3.0.0"}
