@@ -1,14 +1,11 @@
 // Headless playtest: loads the real game, checks counts + core interactions.
 // Needs playwright + a chromium binary: CHROME_PATH=/path/to/chrome node tests/playtest.mjs
-// (PLAYWRIGHT_PATH may point at a playwright index.mjs if not installed locally.)
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
+import pw from "playwright";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const gameUrl = pathToFileURL(join(here, "..", "game", "index.html")).href;
-let pw;
-try { pw = await import(process.env.PLAYWRIGHT_PATH || "playwright"); }
-catch { console.error("playwright not available; set PLAYWRIGHT_PATH"); process.exit(2); }
 const browser = await pw.chromium.launch({
   executablePath: process.env.CHROME_PATH || undefined,
   args: ["--no-sandbox", "--disable-dev-shm-usage"],
