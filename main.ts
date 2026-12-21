@@ -119,7 +119,7 @@ const dossier = {
   gameFileBytes: Buffer.byteLength(gameHtml),
   screenshots: ["screenshots/1-chase.jpg", "screenshots/2-cockpit.jpg",
                 "screenshots/3-hangar.jpg", "screenshots/4-debrief.jpg"],
-  generatedAt: new Date().toISOString(),
+  generatedAt: "2026-12-21T00:00:00.000Z",
 };
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || join(here, "output");
